@@ -1,0 +1,20 @@
+{
+  "main": {
+    "n_anchors": 50,
+    "precision_at_k": 0.236,
+    "recall_at_k": 0.236,
+    "mrr": 0.44933333333333336,
+    "avg_latency_ms": 1.5774826999950164,
+    "median_latency_ms": 1.5474049999966155,
+    "k": 5
+  },
+  "accord_baseline": {
+    "n_anchors": 50,
+    "precision_at_k": 0.10000000000000002,
+    "recall_at_k": 0.10000000000000002,
+    "mrr": 0.18600000000000003,
+    "avg_latency_ms": 1.2902202800046325,
+    "median_latency_ms": 1.2822045000007165,
+    "k": 5
+  }
+}

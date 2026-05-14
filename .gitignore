@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtualenv
+venv/
+.venv/
+env/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Generated data (regenerate with `python run_pipeline.py`)
+data/processed/_tune_matrix.npz
+data/processed/_tune_meta.json
+
+# Streamlit
+.streamlit/secrets.toml
